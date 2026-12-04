@@ -1,0 +1,45 @@
+:root {
+  --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e6e3dc;
+  --card: #ffffff; --accent: #2f6b58; --open: #b07a1f;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141413; --fg: #ecebe6; --muted: #9b9a94; --line: #2c2b28; --card: #1c1c1a; --accent: #6fbf9f; --open: #e0b25a; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; max-width: 880px; padding: 40px 16px 64px;
+  background: var(--bg); color: var(--fg);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+h2 { font-size: 1.1rem; margin: 40px 0 12px; }
+.sub { color: var(--muted); margin: 0; max-width: 640px; }
+.stats { display: flex; gap: 28px; margin-top: 24px; flex-wrap: wrap; }
+.stats span { display: block; font-size: 2.2rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stats label { color: var(--muted); font-size: 0.9rem; }
+.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.project {
+  display: flex; flex-direction: column; padding: 12px 14px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg);
+}
+.project:hover { border-color: var(--accent); text-decoration: none; }
+.project .name { font-weight: 600; overflow-wrap: anywhere; }
+.project .count { color: var(--muted); font-size: 0.9rem; }
+.filters { display: flex; gap: 8px; margin-bottom: 12px; }
+.filters button {
+  font: inherit; font-size: 0.9rem; padding: 4px 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer;
+}
+.filters button.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.prs { list-style: none; padding: 0; margin: 0; }
+.prs li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.prs .meta { display: block; color: var(--muted); font-size: 0.85rem; }
+.badge {
+  display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 1px 8px;
+  border-radius: 999px; margin-right: 6px; border: 1px solid currentColor;
+}
+.badge.merged { color: var(--accent); }
+.badge.open { color: var(--open); }
+footer { margin-top: 40px; color: var(--muted); font-size: 0.85rem; }

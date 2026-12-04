@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saquib Jawed · Open-source contributions</title>
+  <meta name="description" content="Every upstream pull request by Saquib Jawed (saquibjawedbit), refreshed daily." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Open-source contributions</h1>
+    <p class="sub">
+      Bug fixes by <a href="https://github.com/saquibjawedbit">Saquib Jawed</a> in AI-agent, voice-AI and LLM tooling.
+      Each fix reproduces the bug first and ships with a test that fails without it.
+    </p>
+    <div class="stats">
+      <div><span id="merged">–</span><label>merged</label></div>
+      <div><span id="repos">–</span><label>projects</label></div>
+      <div><span id="open">–</span><label>in review</label></div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>By project</h2>
+      <div id="projects" class="projects"></div>
+    </section>
+    <section>
+      <h2>All pull requests</h2>
+      <div class="filters">
+        <button data-f="all" class="on">All</button>
+        <button data-f="merged">Merged</button>
+        <button data-f="open">In review</button>
+      </div>
+      <ul id="prs" class="prs"></ul>
+    </section>
+  </main>
+
+  <footer>Updated <span id="updated">–</span> by a daily GitHub Action.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

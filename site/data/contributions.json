@@ -1,0 +1,273 @@
+{
+ "user": "saquibjawedbit",
+ "updated": "2026-12-04 18:11 UTC",
+ "merged": 17,
+ "open": 16,
+ "repos": 8,
+ "prs": [
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3863,
+   "title": "fix(red_team): keep vulnerabilities and attacks whose test cases all errored in the overview",
+   "url": "https://github.com/confident-ai/deepeval/pull/3863",
+   "state": "merged",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3861,
+   "title": "fix(red_team): read probes, not probesx, from a sync multi-turn attack",
+   "url": "https://github.com/confident-ai/deepeval/pull/3861",
+   "state": "merged",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7113,
+   "title": "fix(text): read a decimal without a leading zero in expand_numbers and expand_percentages",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7113",
+   "state": "merged",
+   "date": "2026-12-03"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7115,
+   "title": "fix(currency): read an amount without a leading zero (\"$.99\")",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7115",
+   "state": "merged",
+   "date": "2026-12-03"
+  },
+  {
+   "repo": "Mirascope/mirascope",
+   "number": 3052,
+   "title": "fix(llm): yield falsy primitive outputs from structured_stream",
+   "url": "https://github.com/Mirascope/mirascope/pull/3052",
+   "state": "open",
+   "date": "2026-12-02"
+  },
+  {
+   "repo": "Mirascope/mirascope",
+   "number": 3050,
+   "title": "fix(llm): keep docstring descriptions for Annotated Field tool parameters",
+   "url": "https://github.com/Mirascope/mirascope/pull/3050",
+   "state": "open",
+   "date": "2026-12-02"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4475,
+   "title": "FIX: Keep combining marks inside words in InsertPunctuationConverter",
+   "url": "https://github.com/microsoft/PyRIT/pull/4475",
+   "state": "merged",
+   "date": "2026-11-28"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4730,
+   "title": "FIX: Match the real sq0atp- prefix in CredentialLeakScorer's Square Access Token pattern",
+   "url": "https://github.com/microsoft/PyRIT/pull/4730",
+   "state": "open",
+   "date": "2026-11-28"
+  },
+  {
+   "repo": "a2aproject/a2a-python",
+   "number": 1477,
+   "title": "fix(server): serialize ListTasks tasks like GetTask",
+   "url": "https://github.com/a2aproject/a2a-python/pull/1477",
+   "state": "merged",
+   "date": "2026-11-22"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4337,
+   "title": "FIX: Encode the percent sign as 0/0 in MorseConverter",
+   "url": "https://github.com/microsoft/PyRIT/pull/4337",
+   "state": "merged",
+   "date": "2026-11-22"
+  },
+  {
+   "repo": "a2aproject/a2a-python",
+   "number": 1497,
+   "title": "fix(compat): honor ClientCallContext.timeout in the v0.3 gRPC client",
+   "url": "https://github.com/a2aproject/a2a-python/pull/1497",
+   "state": "merged",
+   "date": "2026-11-20"
+  },
+  {
+   "repo": "aws-powertools/powertools-lambda-python",
+   "number": 8839,
+   "title": "fix(parameters): ignore malformed POWERTOOLS_PARAMETERS_SSM_DECRYPT instead of crashing",
+   "url": "https://github.com/aws-powertools/powertools-lambda-python/pull/8839",
+   "state": "merged",
+   "date": "2026-11-20"
+  },
+  {
+   "repo": "aws-powertools/powertools-lambda-python",
+   "number": 8838,
+   "title": "fix(logger): keep string messages that are valid JSON scalars as strings",
+   "url": "https://github.com/aws-powertools/powertools-lambda-python/pull/8838",
+   "state": "merged",
+   "date": "2026-11-20"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4390,
+   "title": "FIX: Keep combining marks inside words masked by SATAMaskingConverter",
+   "url": "https://github.com/microsoft/PyRIT/pull/4390",
+   "state": "merged",
+   "date": "2026-11-19"
+  },
+  {
+   "repo": "NVIDIA/NeMo-Agent-Toolkit",
+   "number": 2614,
+   "title": "fix(mcp): fetch every page of tools from paginated MCP servers",
+   "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2614",
+   "state": "merged",
+   "date": "2026-11-18"
+  },
+  {
+   "repo": "a2aproject/a2a-python",
+   "number": 1486,
+   "title": "fix(compat): percent-encode ids in v0.3 REST push config delete path",
+   "url": "https://github.com/a2aproject/a2a-python/pull/1486",
+   "state": "merged",
+   "date": "2026-11-18"
+  },
+  {
+   "repo": "microsoft/agent-governance-toolkit",
+   "number": 4610,
+   "title": "fix(agent-os): honour a zero threshold in the hibernation manager",
+   "url": "https://github.com/microsoft/agent-governance-toolkit/pull/4610",
+   "state": "open",
+   "date": "2026-11-18"
+  },
+  {
+   "repo": "a2aproject/a2a-python",
+   "number": 1481,
+   "title": "fix(compat): return result: null for v0.3 pushNotificationConfig/delete",
+   "url": "https://github.com/a2aproject/a2a-python/pull/1481",
+   "state": "merged",
+   "date": "2026-11-17"
+  },
+  {
+   "repo": "docling-project/docling",
+   "number": 5435,
+   "title": "fix(asciidoc): parse links and inline marks in list items",
+   "url": "https://github.com/docling-project/docling/pull/5435",
+   "state": "open",
+   "date": "2026-11-17"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4352,
+   "title": "FIX: Fold non-ASCII case in case-insensitive text matching",
+   "url": "https://github.com/microsoft/PyRIT/pull/4352",
+   "state": "open",
+   "date": "2026-11-17"
+  },
+  {
+   "repo": "microsoft/agent-governance-toolkit",
+   "number": 4589,
+   "title": "fix(agent-hypervisor): stop repeated Prometheus exports from double-counting ring events",
+   "url": "https://github.com/microsoft/agent-governance-toolkit/pull/4589",
+   "state": "open",
+   "date": "2026-11-17"
+  },
+  {
+   "repo": "microsoft/agent-governance-toolkit",
+   "number": 4586,
+   "title": "fix(agent-hypervisor): report ring 0 in the current ring gauge",
+   "url": "https://github.com/microsoft/agent-governance-toolkit/pull/4586",
+   "state": "open",
+   "date": "2026-11-17"
+  },
+  {
+   "repo": "docling-project/docling",
+   "number": 5409,
+   "title": "fix(html): treat <strike> as strikethrough",
+   "url": "https://github.com/docling-project/docling/pull/5409",
+   "state": "open",
+   "date": "2026-11-16"
+  },
+  {
+   "repo": "docling-project/docling",
+   "number": 5383,
+   "title": "fix(docx): treat double strikethrough as strikethrough",
+   "url": "https://github.com/docling-project/docling/pull/5383",
+   "state": "open",
+   "date": "2026-11-15"
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "number": 27791,
+   "title": "Refresh cached records after `merge_records` / `delete_records` on a Databricks `EvaluationDataset`",
+   "url": "https://github.com/mlflow/mlflow/pull/27791",
+   "state": "open",
+   "date": "2026-11-15"
+  },
+  {
+   "repo": "livekit/agents",
+   "number": 8573,
+   "title": "fix(inference): use max of window minimums in interruption probability",
+   "url": "https://github.com/livekit/agents/pull/8573",
+   "state": "open",
+   "date": "2026-11-15"
+  },
+  {
+   "repo": "microsoft/agent-framework",
+   "number": 8673,
+   "title": "Python: Support knowledge_source_params in AzureAISearchContextProvider",
+   "url": "https://github.com/microsoft/agent-framework/pull/8673",
+   "state": "merged",
+   "date": "2026-09-29"
+  },
+  {
+   "repo": "pydantic/pydantic",
+   "number": 13859,
+   "title": "Always pop field name and model type stacks during schema generation",
+   "url": "https://github.com/pydantic/pydantic/pull/13859",
+   "state": "merged",
+   "date": "2026-09-25"
+  },
+  {
+   "repo": "crewAIInc/crewAI",
+   "number": 7750,
+   "title": "fix(memory): handle non-dict and null values in kickoff task outputs storage",
+   "url": "https://github.com/crewAIInc/crewAI/pull/7750",
+   "state": "open",
+   "date": "2026-09-24"
+  },
+  {
+   "repo": "microsoft/agent-framework",
+   "number": 8654,
+   "title": "Python: Keep null fields out of Azure DocumentDB membership filters",
+   "url": "https://github.com/microsoft/agent-framework/pull/8654",
+   "state": "merged",
+   "date": "2026-09-23"
+  },
+  {
+   "repo": "agno-agi/agno",
+   "number": 10487,
+   "title": "[fix] Stop coercing \"true\"/\"false\"/\"null\" strings for string-typed tool parameters",
+   "url": "https://github.com/agno-agi/agno/pull/10487",
+   "state": "open",
+   "date": "2026-09-23"
+  },
+  {
+   "repo": "agno-agi/agno",
+   "number": 10485,
+   "title": "[fix] Keep Gemini function responses separate from following user text",
+   "url": "https://github.com/agno-agi/agno/pull/10485",
+   "state": "open",
+   "date": "2026-09-23"
+  },
+  {
+   "repo": "agno-agi/agno",
+   "number": 10483,
+   "title": "[fix] Make session_id optional in Step.get_chat_history",
+   "url": "https://github.com/agno-agi/agno/pull/10483",
+   "state": "open",
+   "date": "2026-09-23"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-04 18:12 UTC",
+ "updated": "2026-12-05 08:08 UTC",
  "merged": 17,
- "open": 16,
+ "open": 22,
  "repos": 8,
  "prs": [
   {
@@ -19,6 +19,54 @@
    "title": "fix(red_team): read probes, not probesx, from a sync multi-turn attack",
    "url": "https://github.com/confident-ai/deepeval/pull/3861",
    "state": "merged",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7171,
+   "title": "fix(openai): resample OpenAI TTS audio to the pipeline's rate",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7171",
+   "state": "open",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7169,
+   "title": "fix(elevenlabs): label audio with the rate ElevenLabs synthesizes at",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7169",
+   "state": "open",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7167,
+   "title": "fix(text): keep a same-delimiter KEEP pattern's end whole in PatternPairAggregator TOKEN mode",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7167",
+   "state": "open",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7165,
+   "title": "fix(text): keep a same-delimiter end tag whole in SkipTagsAggregator TOKEN mode",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7165",
+   "state": "open",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3906,
+   "title": "fix(evaluate): classify MCP tool calls in assert_test",
+   "url": "https://github.com/confident-ai/deepeval/pull/3906",
+   "state": "open",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3904,
+   "title": "fix(test_case): tag MCP expected tools on conversational test cases",
+   "url": "https://github.com/confident-ai/deepeval/pull/3904",
+   "state": "open",
    "date": "2026-12-04"
   },
   {
@@ -150,18 +198,18 @@
    "date": "2026-11-17"
   },
   {
-   "repo": "docling-project/docling",
-   "number": 5435,
-   "title": "fix(asciidoc): parse links and inline marks in list items",
-   "url": "https://github.com/docling-project/docling/pull/5435",
-   "state": "open",
-   "date": "2026-11-17"
-  },
-  {
    "repo": "microsoft/PyRIT",
    "number": 4352,
    "title": "FIX: Fold non-ASCII case in case-insensitive text matching",
    "url": "https://github.com/microsoft/PyRIT/pull/4352",
+   "state": "open",
+   "date": "2026-11-17"
+  },
+  {
+   "repo": "docling-project/docling",
+   "number": 5435,
+   "title": "fix(asciidoc): parse links and inline marks in list items",
+   "url": "https://github.com/docling-project/docling/pull/5435",
    "state": "open",
    "date": "2026-11-17"
   },

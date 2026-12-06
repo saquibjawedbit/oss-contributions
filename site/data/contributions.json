@@ -1,10 +1,42 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-05 08:08 UTC",
+ "updated": "2026-12-06 07:53 UTC",
  "merged": 17,
- "open": 22,
+ "open": 26,
  "repos": 8,
  "prs": [
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4913,
+   "title": "FIX: fold non-ASCII case in the Equals text matcher",
+   "url": "https://github.com/microsoft/PyRIT/pull/4913",
+   "state": "open",
+   "date": "2026-12-05"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7203,
+   "title": "fix(camb): label TTS audio with the model's native sample rate",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7203",
+   "state": "open",
+   "date": "2026-12-05"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3921,
+   "title": "fix(synthesizer): keep context scores aligned when a chunk is skipped",
+   "url": "https://github.com/confident-ai/deepeval/pull/3921",
+   "state": "open",
+   "date": "2026-12-05"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3919,
+   "title": "fix(evaluate): hide no-verdict cases from failing/passing console filters",
+   "url": "https://github.com/confident-ai/deepeval/pull/3919",
+   "state": "open",
+   "date": "2026-12-05"
+  },
   {
    "repo": "confident-ai/deepeval",
    "number": 3863,
@@ -19,6 +51,22 @@
    "title": "fix(red_team): read probes, not probesx, from a sync multi-turn attack",
    "url": "https://github.com/confident-ai/deepeval/pull/3861",
    "state": "merged",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3904,
+   "title": "fix(test_case): tag MCP expected tools on conversational test cases",
+   "url": "https://github.com/confident-ai/deepeval/pull/3904",
+   "state": "open",
+   "date": "2026-12-04"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3906,
+   "title": "fix(evaluate): classify MCP tool calls in assert_test",
+   "url": "https://github.com/confident-ai/deepeval/pull/3906",
+   "state": "open",
    "date": "2026-12-04"
   },
   {
@@ -50,22 +98,6 @@
    "number": 7165,
    "title": "fix(text): keep a same-delimiter end tag whole in SkipTagsAggregator TOKEN mode",
    "url": "https://github.com/pipecat-ai/pipecat/pull/7165",
-   "state": "open",
-   "date": "2026-12-04"
-  },
-  {
-   "repo": "confident-ai/deepeval",
-   "number": 3906,
-   "title": "fix(evaluate): classify MCP tool calls in assert_test",
-   "url": "https://github.com/confident-ai/deepeval/pull/3906",
-   "state": "open",
-   "date": "2026-12-04"
-  },
-  {
-   "repo": "confident-ai/deepeval",
-   "number": 3904,
-   "title": "fix(test_case): tag MCP expected tools on conversational test cases",
-   "url": "https://github.com/confident-ai/deepeval/pull/3904",
    "state": "open",
    "date": "2026-12-04"
   },
@@ -238,6 +270,14 @@
    "date": "2026-11-16"
   },
   {
+   "repo": "livekit/agents",
+   "number": 8573,
+   "title": "fix(inference): use max of window minimums in interruption probability",
+   "url": "https://github.com/livekit/agents/pull/8573",
+   "state": "open",
+   "date": "2026-11-15"
+  },
+  {
    "repo": "docling-project/docling",
    "number": 5383,
    "title": "fix(docx): treat double strikethrough as strikethrough",
@@ -250,14 +290,6 @@
    "number": 27791,
    "title": "Refresh cached records after `merge_records` / `delete_records` on a Databricks `EvaluationDataset`",
    "url": "https://github.com/mlflow/mlflow/pull/27791",
-   "state": "open",
-   "date": "2026-11-15"
-  },
-  {
-   "repo": "livekit/agents",
-   "number": 8573,
-   "title": "fix(inference): use max of window minimums in interruption probability",
-   "url": "https://github.com/livekit/agents/pull/8573",
    "state": "open",
    "date": "2026-11-15"
   },

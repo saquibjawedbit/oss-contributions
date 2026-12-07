@@ -1,10 +1,122 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-06 07:53 UTC",
- "merged": 17,
- "open": 26,
+ "updated": "2026-12-07 08:40 UTC",
+ "merged": 20,
+ "open": 34,
  "repos": 8,
  "prs": [
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7169,
+   "title": "fix(elevenlabs): label audio with the rate ElevenLabs synthesizes at",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7169",
+   "state": "merged",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7171,
+   "title": "fix(openai): resample OpenAI TTS audio to the pipeline's rate",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7171",
+   "state": "merged",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4730,
+   "title": "FIX: Match the real sq0atp- prefix in CredentialLeakScorer's Square Access Token pattern",
+   "url": "https://github.com/microsoft/PyRIT/pull/4730",
+   "state": "merged",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3993,
+   "title": "fix(task_completion): keep an inferred task out of the task argument",
+   "url": "https://github.com/confident-ai/deepeval/pull/3993",
+   "state": "open",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "Mirascope/mirascope",
+   "number": 3071,
+   "title": "fix(llm): detect ctx when other type hints can't be resolved",
+   "url": "https://github.com/Mirascope/mirascope/pull/3071",
+   "state": "open",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4987,
+   "title": "FIX: Keep grapheme clusters whole in TapCodeConverter",
+   "url": "https://github.com/microsoft/PyRIT/pull/4987",
+   "state": "open",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4989,
+   "title": "FIX: Keep grapheme clusters whole in ZalgoConverter",
+   "url": "https://github.com/microsoft/PyRIT/pull/4989",
+   "state": "open",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3988,
+   "title": "fix(benchmarks): separate BBQ few-shot examples in the prompt",
+   "url": "https://github.com/confident-ai/deepeval/pull/3988",
+   "state": "open",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3945,
+   "title": "fix(metrics): count each out-of-character turn once in RoleAdherenceMetric",
+   "url": "https://github.com/confident-ai/deepeval/pull/3945",
+   "state": "open",
+   "date": "2026-12-06"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3947,
+   "title": "fix(dataset): keep local goldens intact when pushing to Confident AI",
+   "url": "https://github.com/confident-ai/deepeval/pull/3947",
+   "state": "open",
+   "date": "2026-12-06"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4959,
+   "title": "FIX: Keep grapheme clusters whole in NatoConverter",
+   "url": "https://github.com/microsoft/PyRIT/pull/4959",
+   "state": "open",
+   "date": "2026-12-06"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4957,
+   "title": "FIX: Keep grapheme clusters whole in CharSwapConverter",
+   "url": "https://github.com/microsoft/PyRIT/pull/4957",
+   "state": "open",
+   "date": "2026-12-06"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4961,
+   "title": "FIX: Keep EquityMedQA prompts in a stable order when deduplicating",
+   "url": "https://github.com/microsoft/PyRIT/pull/4961",
+   "state": "open",
+   "date": "2026-12-06"
+  },
+  {
+   "repo": "Mirascope/mirascope",
+   "number": 3065,
+   "title": "fix(anthropic): don't force the format tool when manual thinking is enabled",
+   "url": "https://github.com/Mirascope/mirascope/pull/3065",
+   "state": "open",
+   "date": "2026-12-06"
+  },
   {
    "repo": "microsoft/PyRIT",
    "number": 4913,
@@ -71,22 +183,6 @@
   },
   {
    "repo": "pipecat-ai/pipecat",
-   "number": 7171,
-   "title": "fix(openai): resample OpenAI TTS audio to the pipeline's rate",
-   "url": "https://github.com/pipecat-ai/pipecat/pull/7171",
-   "state": "open",
-   "date": "2026-12-04"
-  },
-  {
-   "repo": "pipecat-ai/pipecat",
-   "number": 7169,
-   "title": "fix(elevenlabs): label audio with the rate ElevenLabs synthesizes at",
-   "url": "https://github.com/pipecat-ai/pipecat/pull/7169",
-   "state": "open",
-   "date": "2026-12-04"
-  },
-  {
-   "repo": "pipecat-ai/pipecat",
    "number": 7167,
    "title": "fix(text): keep a same-delimiter KEEP pattern's end whole in PatternPairAggregator TOKEN mode",
    "url": "https://github.com/pipecat-ai/pipecat/pull/7167",
@@ -139,14 +235,6 @@
    "title": "FIX: Keep combining marks inside words in InsertPunctuationConverter",
    "url": "https://github.com/microsoft/PyRIT/pull/4475",
    "state": "merged",
-   "date": "2026-11-28"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "number": 4730,
-   "title": "FIX: Match the real sq0atp- prefix in CredentialLeakScorer's Square Access Token pattern",
-   "url": "https://github.com/microsoft/PyRIT/pull/4730",
-   "state": "open",
    "date": "2026-11-28"
   },
   {

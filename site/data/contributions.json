@@ -1,6 +1,6 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-07 08:40 UTC",
+ "updated": "2026-12-08 11:03 UTC",
  "merged": 20,
  "open": 34,
  "repos": 8,
@@ -30,18 +30,18 @@
    "date": "2026-12-07"
   },
   {
-   "repo": "confident-ai/deepeval",
-   "number": 3993,
-   "title": "fix(task_completion): keep an inferred task out of the task argument",
-   "url": "https://github.com/confident-ai/deepeval/pull/3993",
-   "state": "open",
-   "date": "2026-12-07"
-  },
-  {
    "repo": "Mirascope/mirascope",
    "number": 3071,
    "title": "fix(llm): detect ctx when other type hints can't be resolved",
    "url": "https://github.com/Mirascope/mirascope/pull/3071",
+   "state": "open",
+   "date": "2026-12-07"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3993,
+   "title": "fix(task_completion): keep an inferred task out of the task argument",
+   "url": "https://github.com/confident-ai/deepeval/pull/3993",
    "state": "open",
    "date": "2026-12-07"
   },

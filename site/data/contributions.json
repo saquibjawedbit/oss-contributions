@@ -1,10 +1,106 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-08 11:03 UTC",
- "merged": 20,
- "open": 34,
+ "updated": "2026-12-09 11:45 UTC",
+ "merged": 22,
+ "open": 42,
  "repos": 8,
  "prs": [
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4913,
+   "title": "FIX: fold non-ASCII case in the Equals text matcher",
+   "url": "https://github.com/microsoft/PyRIT/pull/4913",
+   "state": "merged",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 4352,
+   "title": "FIX: Fold non-ASCII case in case-insensitive text matching",
+   "url": "https://github.com/microsoft/PyRIT/pull/4352",
+   "state": "merged",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "neuml/txtai",
+   "number": 1816,
+   "title": "Convert hyphenated tool names to Python identifiers for smolagents",
+   "url": "https://github.com/neuml/txtai/pull/1816",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "steel-dev/steel-browser",
+   "number": 476,
+   "title": "fix(api): read PDF dates with a Z00'00' suffix or an hours-only offset",
+   "url": "https://github.com/steel-dev/steel-browser/pull/476",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "bolna-ai/bolna",
+   "number": 1317,
+   "title": "fix: drop keyword weights from Deepgram Nova-3 and Flux keyterms",
+   "url": "https://github.com/bolna-ai/bolna/pull/1317",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "elevenlabs/elevenlabs-python",
+   "number": 966,
+   "title": "Read ELEVENLABS_API_KEY when the client is created, not at import",
+   "url": "https://github.com/elevenlabs/elevenlabs-python/pull/966",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 4013,
+   "title": "fix(langchain): support the patched @tool decorator without parentheses",
+   "url": "https://github.com/confident-ai/deepeval/pull/4013",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7290,
+   "title": "fix(transports): send interruptions from the websocket client output transport",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7290",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 5071,
+   "title": "FIX: Keep blocked chunk error payloads out of ChunkedRequestAttack combined text",
+   "url": "https://github.com/microsoft/PyRIT/pull/5071",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "number": 7288,
+   "title": "fix(aggregators): keep text after a sentence end out of SentenceAggregator's sentence",
+   "url": "https://github.com/pipecat-ai/pipecat/pull/7288",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 5069,
+   "title": "FIX: Keep SeedGroup harm categories in first-occurrence order",
+   "url": "https://github.com/microsoft/PyRIT/pull/5069",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "Mirascope/mirascope",
+   "number": 3080,
+   "title": "fix(ops): serialize Document content in GenAI span messages",
+   "url": "https://github.com/Mirascope/mirascope/pull/3080",
+   "state": "open",
+   "date": "2026-12-08"
+  },
   {
    "repo": "pipecat-ai/pipecat",
    "number": 7169,
@@ -116,14 +212,6 @@
    "url": "https://github.com/Mirascope/mirascope/pull/3065",
    "state": "open",
    "date": "2026-12-06"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "number": 4913,
-   "title": "FIX: fold non-ASCII case in the Equals text matcher",
-   "url": "https://github.com/microsoft/PyRIT/pull/4913",
-   "state": "open",
-   "date": "2026-12-05"
   },
   {
    "repo": "pipecat-ai/pipecat",
@@ -315,14 +403,6 @@
    "title": "fix(compat): return result: null for v0.3 pushNotificationConfig/delete",
    "url": "https://github.com/a2aproject/a2a-python/pull/1481",
    "state": "merged",
-   "date": "2026-11-17"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "number": 4352,
-   "title": "FIX: Fold non-ASCII case in case-insensitive text matching",
-   "url": "https://github.com/microsoft/PyRIT/pull/4352",
-   "state": "open",
    "date": "2026-11-17"
   },
   {

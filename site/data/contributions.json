@@ -1,6 +1,6 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-09 11:45 UTC",
+ "updated": "2026-12-10 14:39 UTC",
  "merged": 22,
  "open": 42,
  "repos": 8,
@@ -166,22 +166,6 @@
    "date": "2026-12-07"
   },
   {
-   "repo": "confident-ai/deepeval",
-   "number": 3945,
-   "title": "fix(metrics): count each out-of-character turn once in RoleAdherenceMetric",
-   "url": "https://github.com/confident-ai/deepeval/pull/3945",
-   "state": "open",
-   "date": "2026-12-06"
-  },
-  {
-   "repo": "confident-ai/deepeval",
-   "number": 3947,
-   "title": "fix(dataset): keep local goldens intact when pushing to Confident AI",
-   "url": "https://github.com/confident-ai/deepeval/pull/3947",
-   "state": "open",
-   "date": "2026-12-06"
-  },
-  {
    "repo": "microsoft/PyRIT",
    "number": 4959,
    "title": "FIX: Keep grapheme clusters whole in NatoConverter",
@@ -194,6 +178,22 @@
    "number": 4957,
    "title": "FIX: Keep grapheme clusters whole in CharSwapConverter",
    "url": "https://github.com/microsoft/PyRIT/pull/4957",
+   "state": "open",
+   "date": "2026-12-06"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3945,
+   "title": "fix(metrics): count each out-of-character turn once in RoleAdherenceMetric",
+   "url": "https://github.com/confident-ai/deepeval/pull/3945",
+   "state": "open",
+   "date": "2026-12-06"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "number": 3947,
+   "title": "fix(dataset): keep local goldens intact when pushing to Confident AI",
+   "url": "https://github.com/confident-ai/deepeval/pull/3947",
    "state": "open",
    "date": "2026-12-06"
   },
@@ -406,18 +406,18 @@
    "date": "2026-11-17"
   },
   {
-   "repo": "docling-project/docling",
-   "number": 5435,
-   "title": "fix(asciidoc): parse links and inline marks in list items",
-   "url": "https://github.com/docling-project/docling/pull/5435",
-   "state": "open",
-   "date": "2026-11-17"
-  },
-  {
    "repo": "microsoft/agent-governance-toolkit",
    "number": 4589,
    "title": "fix(agent-hypervisor): stop repeated Prometheus exports from double-counting ring events",
    "url": "https://github.com/microsoft/agent-governance-toolkit/pull/4589",
+   "state": "open",
+   "date": "2026-11-17"
+  },
+  {
+   "repo": "docling-project/docling",
+   "number": 5435,
+   "title": "fix(asciidoc): parse links and inline marks in list items",
+   "url": "https://github.com/docling-project/docling/pull/5435",
    "state": "open",
    "date": "2026-11-17"
   },

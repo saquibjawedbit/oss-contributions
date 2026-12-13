@@ -1,10 +1,18 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-12 14:57 UTC",
- "merged": 30,
- "open": 34,
- "repos": 9,
+ "updated": "2026-12-13 13:39 UTC",
+ "merged": 31,
+ "open": 33,
+ "repos": 10,
  "prs": [
+  {
+   "repo": "neuml/txtai",
+   "number": 1816,
+   "title": "Convert hyphenated tool names to Python identifiers for smolagents",
+   "url": "https://github.com/neuml/txtai/pull/1816",
+   "state": "merged",
+   "date": "2026-12-12"
+  },
   {
    "repo": "microsoft/PyRIT",
    "number": 4957,
@@ -83,14 +91,6 @@
    "title": "FIX: Fold non-ASCII case in case-insensitive text matching",
    "url": "https://github.com/microsoft/PyRIT/pull/4352",
    "state": "merged",
-   "date": "2026-12-08"
-  },
-  {
-   "repo": "neuml/txtai",
-   "number": 1816,
-   "title": "Convert hyphenated tool names to Python identifiers for smolagents",
-   "url": "https://github.com/neuml/txtai/pull/1816",
-   "state": "open",
    "date": "2026-12-08"
   },
   {

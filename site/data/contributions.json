@@ -1,8 +1,8 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-13 13:39 UTC",
+ "updated": "2026-12-14 14:36 UTC",
  "merged": 31,
- "open": 33,
+ "open": 32,
  "repos": 10,
  "prs": [
   {
@@ -476,14 +476,6 @@
    "url": "https://github.com/pydantic/pydantic/pull/13859",
    "state": "merged",
    "date": "2026-09-25"
-  },
-  {
-   "repo": "crewAIInc/crewAI",
-   "number": 7750,
-   "title": "fix(memory): handle non-dict and null values in kickoff task outputs storage",
-   "url": "https://github.com/crewAIInc/crewAI/pull/7750",
-   "state": "open",
-   "date": "2026-09-24"
   },
   {
    "repo": "microsoft/agent-framework",

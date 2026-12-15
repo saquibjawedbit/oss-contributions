@@ -1,6 +1,6 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-14 14:36 UTC",
+ "updated": "2026-12-15 19:42 UTC",
  "merged": 31,
  "open": 32,
  "repos": 10,
@@ -94,6 +94,22 @@
    "date": "2026-12-08"
   },
   {
+   "repo": "microsoft/PyRIT",
+   "number": 5071,
+   "title": "FIX: Keep blocked chunk error payloads out of ChunkedRequestAttack combined text",
+   "url": "https://github.com/microsoft/PyRIT/pull/5071",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 5069,
+   "title": "FIX: Keep SeedGroup harm categories in first-occurrence order",
+   "url": "https://github.com/microsoft/PyRIT/pull/5069",
+   "state": "open",
+   "date": "2026-12-08"
+  },
+  {
    "repo": "Mirascope/mirascope",
    "number": 3080,
    "title": "fix(ops): serialize Document content in GenAI span messages",
@@ -142,26 +158,10 @@
    "date": "2026-12-08"
   },
   {
-   "repo": "microsoft/PyRIT",
-   "number": 5071,
-   "title": "FIX: Keep blocked chunk error payloads out of ChunkedRequestAttack combined text",
-   "url": "https://github.com/microsoft/PyRIT/pull/5071",
-   "state": "open",
-   "date": "2026-12-08"
-  },
-  {
    "repo": "pipecat-ai/pipecat",
    "number": 7288,
    "title": "fix(aggregators): keep text after a sentence end out of SentenceAggregator's sentence",
    "url": "https://github.com/pipecat-ai/pipecat/pull/7288",
-   "state": "open",
-   "date": "2026-12-08"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "number": 5069,
-   "title": "FIX: Keep SeedGroup harm categories in first-occurrence order",
-   "url": "https://github.com/microsoft/PyRIT/pull/5069",
    "state": "open",
    "date": "2026-12-08"
   },

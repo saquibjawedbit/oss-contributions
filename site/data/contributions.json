@@ -1,8 +1,8 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-16 11:49 UTC",
+ "updated": "2026-12-17 06:14 UTC",
  "merged": 31,
- "open": 32,
+ "open": 31,
  "repos": 10,
  "prs": [
   {
@@ -450,14 +450,6 @@
    "number": 5383,
    "title": "fix(docx): treat double strikethrough as strikethrough",
    "url": "https://github.com/docling-project/docling/pull/5383",
-   "state": "open",
-   "date": "2026-11-15"
-  },
-  {
-   "repo": "mlflow/mlflow",
-   "number": 27791,
-   "title": "Refresh cached records after `merge_records` / `delete_records` on a Databricks `EvaluationDataset`",
-   "url": "https://github.com/mlflow/mlflow/pull/27791",
    "state": "open",
    "date": "2026-11-15"
   },

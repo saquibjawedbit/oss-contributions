@@ -1,10 +1,26 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-17 06:14 UTC",
- "merged": 31,
- "open": 31,
+ "updated": "2026-12-18 05:40 UTC",
+ "merged": 33,
+ "open": 29,
  "repos": 10,
  "prs": [
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 5069,
+   "title": "FIX: Keep SeedGroup harm categories in first-occurrence order",
+   "url": "https://github.com/microsoft/PyRIT/pull/5069",
+   "state": "merged",
+   "date": "2026-12-17"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "number": 5071,
+   "title": "FIX: Keep blocked chunk error payloads out of ChunkedRequestAttack combined text",
+   "url": "https://github.com/microsoft/PyRIT/pull/5071",
+   "state": "merged",
+   "date": "2026-12-17"
+  },
   {
    "repo": "neuml/txtai",
    "number": 1816,
@@ -91,22 +107,6 @@
    "title": "FIX: Fold non-ASCII case in case-insensitive text matching",
    "url": "https://github.com/microsoft/PyRIT/pull/4352",
    "state": "merged",
-   "date": "2026-12-08"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "number": 5071,
-   "title": "FIX: Keep blocked chunk error payloads out of ChunkedRequestAttack combined text",
-   "url": "https://github.com/microsoft/PyRIT/pull/5071",
-   "state": "open",
-   "date": "2026-12-08"
-  },
-  {
-   "repo": "microsoft/PyRIT",
-   "number": 5069,
-   "title": "FIX: Keep SeedGroup harm categories in first-occurrence order",
-   "url": "https://github.com/microsoft/PyRIT/pull/5069",
-   "state": "open",
    "date": "2026-12-08"
   },
   {

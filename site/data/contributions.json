@@ -1,6 +1,6 @@
 {
  "user": "saquibjawedbit",
- "updated": "2026-12-30 06:55 UTC",
+ "updated": "2026-12-31 06:57 UTC",
  "merged": 34,
  "open": 28,
  "repos": 11,
@@ -239,6 +239,14 @@
   },
   {
    "repo": "confident-ai/deepeval",
+   "number": 3919,
+   "title": "fix(evaluate): hide no-verdict cases from failing/passing console filters",
+   "url": "https://github.com/confident-ai/deepeval/pull/3919",
+   "state": "open",
+   "date": "2026-12-05"
+  },
+  {
+   "repo": "confident-ai/deepeval",
    "number": 3921,
    "title": "fix(synthesizer): keep context scores aligned when a chunk is skipped",
    "url": "https://github.com/confident-ai/deepeval/pull/3921",
@@ -250,14 +258,6 @@
    "number": 7203,
    "title": "fix(camb): label TTS audio with the model's native sample rate",
    "url": "https://github.com/pipecat-ai/pipecat/pull/7203",
-   "state": "open",
-   "date": "2026-12-05"
-  },
-  {
-   "repo": "confident-ai/deepeval",
-   "number": 3919,
-   "title": "fix(evaluate): hide no-verdict cases from failing/passing console filters",
-   "url": "https://github.com/confident-ai/deepeval/pull/3919",
    "state": "open",
    "date": "2026-12-05"
   },
